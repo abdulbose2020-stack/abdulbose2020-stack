@@ -1,4 +1,6 @@
-# Hi, I'm a Flutter & Dart Developer 👋
+# Abdullahi Ahmad Bose
+
+**Flutter & Dart Developer**
 
 I build practical mobile applications with Flutter and Dart, with a growing focus on maintainable architecture, reliable application behaviour, API integration, and automated testing.
 
@@ -31,7 +33,13 @@ A Flutter application exploring Qur'an reading and Tafseer audio architecture, w
 A task management application demonstrating Firebase Authentication, Firestore integration, user-specific security rules, and state management.
 
 ### [E-commerce App](https://github.com/abdulbose2020-stack/ecommerce_app)
-A Flutter shopping application featuring product discovery, search, categories, favourites, cart management, and checkout flows.
+A Flutter shopping application featuring product discovery, search, categories, favourites, cart management, and a demo checkout flow.
+
+### [Weather App](https://github.com/abdulbose2020-stack/weather_app)
+A Flutter app that retrieves current city weather from the OpenWeather API and presents current conditions and weather details.
+
+### [Calculator App](https://github.com/abdulbose2020-stack/calculator_app)
+A Flutter calculator demonstrating basic arithmetic, decimal input, clear and backspace controls, and division-by-zero handling.
 
 ### [Postman API Testing Portfolio](https://github.com/abdulbose2020-stack/postman-api-testing-portfolio)
 A practical API testing collection demonstrating HTTP methods, response assertions, authentication scenarios, Newman, and GitHub Actions.
