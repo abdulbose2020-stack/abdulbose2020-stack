@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm a Flutter & Dart Developer 👋
 
-<!--
-**abdulbose2020-stack/abdulbose2020-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical mobile applications with Flutter and Dart, with a growing focus on maintainable architecture, reliable application behaviour, API integration, and automated testing.
 
-Here are some ideas to get you started:
+I enjoy understanding how software works beneath the UI — from state management and data flow to authentication, persistence, and backend integration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- 📱 Building cross-platform applications with Flutter and Dart.
+- 🔌 Working with REST APIs, Firebase, and backend integrations.
+- 🏗️ Learning and applying clean, feature-oriented architecture.
+- 🧪 Improving application reliability through automated testing.
+- 🌱 Continuously developing my software engineering skills.
+
+## Technologies & Tools
+
+**Languages:** Dart, Python, JavaScript
+
+**Mobile:** Flutter, Riverpod
+
+**Backend & Data:** FastAPI, Firebase, PostgreSQL, SQLite, Firestore
+
+**Tools:** Git, GitHub, Postman, Docker
+
+## Featured Projects
+
+### [Tafseer Audio](https://github.com/abdulbose2020-stack/tafseer_audio)
+A Flutter application exploring Qur'an reading and Tafseer audio architecture, with feature-first organisation, offline data support, and automated tests.
+
+### [Firebase Task Manager](https://github.com/abdulbose2020-stack/firebase_task_manager)
+A task management application demonstrating Firebase Authentication, Firestore integration, user-specific security rules, and state management.
+
+### [E-commerce App](https://github.com/abdulbose2020-stack/ecommerce_app)
+A Flutter shopping application featuring product discovery, search, categories, favourites, cart management, and checkout flows.
+
+### [Postman API Testing Portfolio](https://github.com/abdulbose2020-stack/postman-api-testing-portfolio)
+A practical API testing collection demonstrating HTTP methods, response assertions, authentication scenarios, Newman, and GitHub Actions.
+
+## Engineering Interests
+
+- Maintainable software architecture
+- API design and integration
+- Authentication and authorization
+- Automated testing and quality assurance
+- Offline-capable mobile applications
+- Reliable data management
+
+## Connect
+
+- GitHub: [abdulbose2020-stack](https://github.com/abdulbose2020-stack)
